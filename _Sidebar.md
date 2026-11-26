@@ -1,5 +1,5 @@
 # 🏠 · Homepage
-[Home]
+[Home](https://github.com/Zanop-Technologies/discussions/wiki)
 
 # 💻 · Installation Instructions 
 
