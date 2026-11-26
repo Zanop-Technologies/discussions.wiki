@@ -70,12 +70,16 @@ Assuming you are done doing it, lets make the ISO
 **Result:**
 <img width="1365" height="392" alt="image" src="https://github.com/user-attachments/assets/12a55fa6-d265-429a-b641-d30a128c841a" />
 
-2. Check the ISO if it is actually there:
+2. Run `make zanop.iso`.
+<img width="1362" height="568" alt="image" src="https://github.com/user-attachments/assets/44a50755-1994-4db5-979a-4d005741730e" />
+
+3. Check the ISO if it is actually there:
 ```bash
 ls -la
 ```
+## Burning on External Media
 
-3. Burn it to a USB:
+4. Burn it to a USB:
 We will be using CRU (Chromebook Recovery Utility) since this a Chromebook.
   - Open CRU:
     <img width="801" height="545" alt="image" src="https://github.com/user-attachments/assets/8cdccd96-c802-42cb-98fa-f74343fb326e" />
@@ -84,7 +88,16 @@ We will be using CRU (Chromebook Recovery Utility) since this a Chromebook.
     <img width="801" height="545" alt="image" src="https://github.com/user-attachments/assets/470a56e3-6358-44c5-b764-d70aa221534c" />
 
   - Upload the `zanop.iso`
+    <img width="964" height="640" alt="image" src="https://github.com/user-attachments/assets/96291cf9-db9f-4120-8248-ba6a88eff1fb" />
+  
+  - Choose a Drive
+    <img width="797" height="526" alt="image" src="https://github.com/user-attachments/assets/160bc5a1-81d2-4577-9d6f-a15b86ff3d01" />
+
+  - Click continue to burn
+    <img width="797" height="526" alt="image" src="https://github.com/user-attachments/assets/1b4423d9-dc5c-444c-a3f8-37f3d6c5b60e" />
     
+**After this, you will go to the next page on how to install this.**
+
 
 
 
